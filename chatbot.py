@@ -27,7 +27,7 @@ def reset_pdf():# reset function
     if os.path.exists("temp.pdf"):
         os.remove("temp.pdf")
 
-st.title("PDF chatbot")
+st.title("DocLens")
 uploaded_file= st.file_uploader("Upload pdf: ",
         type = "pdf"
         ,key=f"pdf_uploader_{st.session_state.uploader_key}")
